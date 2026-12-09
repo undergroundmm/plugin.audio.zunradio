@@ -32,9 +32,11 @@ Máte vkus!</description>
         <website>https://zunradio.cz/</website>
         <source>https://github.com/undergroundmm/plugin.audio.zunradio</source>
         <email>info@undergroundmediamanagement.cz</email>
-        <news>1.0.1 (2026-11-14)
+        <news>1.0.1 (2026-12-09)
 - The add-on no longer installs the visualisation and no longer changes the Kodi settings
 - The scene shows visualization.zunradio when you choose it in Player > Music > Visualisation
+- Opening the scene no longer delays Kodi when it exits
+- A scene that did not open no longer takes Kodi one window back
 
 1.0.0 (2026-11-10)
 - First version: three live streams, the track now playing with its cover and the show on air
